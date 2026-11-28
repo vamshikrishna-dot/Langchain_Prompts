@@ -24,3 +24,5 @@ python-dotenv
 # Machine Learning Utilities
 numpy
 scikit-learn
+
+- `EmbeddingModels/`: OpenAI and Hugging Face embeddings, and document similarity
