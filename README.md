@@ -15,3 +15,5 @@ Practice examples on prompts in LangChain, built while learning LLM applications
 ## Run
 - Chatbot: `python chatbot.py`
 - Streamlit app: `streamlit run prompt_ui.py`
+
+- `EmbeddingModels/`: OpenAI and Hugging Face embeddings, and document similarity
