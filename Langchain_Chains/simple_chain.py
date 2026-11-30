@@ -9,9 +9,9 @@ user_input=input("Topic:")
 parser=StrOutputParser()
 template=PromptTemplate(
     template='give me 2 intersting facts of {user_input}',
-    input_variables=["animal"]
+    input_variables=["user_input"]
 )
 
 chain=template|model|parser
 result=chain.invoke({'user_input':user_input})
-print(result.content)
+print(result)
